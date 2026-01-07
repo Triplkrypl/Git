@@ -13,5 +13,6 @@
     name = someone
 [push]
     default = simple
+    autoSetupRemote = true
 [fetch]
     prune = true
