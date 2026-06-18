@@ -1,0 +1,14 @@
+#! /bin/sh
+
+case "$1" in
+  "add")
+    shift
+    if [ -e "vendor/bin/php-cs-fixer" ]; then
+      vendor/bin/php-cs-fixer fix $*
+    fi
+    git add $*
+  ;;
+  *)
+    git $*
+  ;;
+esac
