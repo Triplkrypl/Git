@@ -1,6 +1,8 @@
 [alias]
+    a = add
     s = status
     c = commit
+    d = diff
     ch = checkout
     st = stash
     b = branch
